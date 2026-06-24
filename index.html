@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Shanee ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <source src="assets/music/birthday_song.mp3" type="audio/mp3">
+</audio>
+
+<!-- Voice Note -->
+<audio id="voiceNote">
+    <source src="assets/audio/voice_message.mp3" type="audio/mp3">
+</audio>
+
+<div class="stars"></div>
+<div class="hearts-container"></div>
+
+<!-- Loading -->
+<section id="loading-screen">
+
+    <div class="loader-content">
+
+        <h1>A Very Special Surprise</h1>
+
+        <h2>Is Waiting For Someone Special...</h2>
+
+        <div class="loader"></div>
+
+    </div>
+
+</section>
+
+
+<!-- Gift -->
+<section id="gift-section" class="hidden">
+
+    <div class="gift-wrapper">
+
+        <div class="gift-box" id="giftBox">
+            🎁
+        </div>
+
+        <h2>Click The Gift To Open Your Surprise</h2>
+
+    </div>
+
+</section>
+
+
+<!-- Cake Section -->
+<section id="cake-section" class="hidden">
+
+    <div class="fairy-lights">
+        ✨ ✨ ✨ ✨ ✨ ✨ ✨ ✨
+    </div>
+
+    <div class="cake-wrapper">
+
+        <div class="cake">🎂</div>
+
+        <div class="candles">
+            🕯️ 🕯️ 🕯️
+        </div>
+
+        <h2>Make A Wish Shanee ✨</h2>
+
+    </div>
+
+</section>
+
+<!-- Birthday Message -->
+<section id="message-section" class="hidden">
+
+    <h1 id="birthday-title"></h1>
+
+    <p id="birthday-text"></p>
+
+    <button id="continueBtn">
+        Continue ❤️
+    </button>
+
+</section>
+
+
+<!-- Gallery -->
+<section id="gallery-section" class="hidden">
+
+    <h1>Beautiful Memories 📸</h1>
+
+    <div class="slideshow-container">
+
+        <img src="assets/images/photo2.jpeg" class="slide active">
+
+        <img src="assets/images/photo3.jpeg" class="slide">
+
+        <img src="assets/images/photo4.jpeg" class="slide">
+
+        <img src="assets/images/photo5.jpeg" class="slide">
+
+        <img src="assets/images/photo6.jpeg" class="slide">
+
+    </div>
+
+    <button id="qualitiesBtn">
+        Next ❤️
+    </button>
+
+</section>
+
+
+<!-- Qualities -->
+<section id="qualities-section" class="hidden">
+
+    <h1>You Are Truly Special 🌸</h1>
+
+    <div class="cards-container">
+
+        <div class="card">💖 Caring</div>
+
+        <div class="card">🌟 Kind-hearted</div>
+
+        <div class="card">😊 Beautiful Smile</div>
+
+        <div class="card">✨ Amazing Person</div>
+
+        <div class="card">🤗 Supportive Friend</div>
+
+        <div class="card">🌸 Truly Special</div>
+
+    </div>
+
+    <button id="voiceBtn">
+        A Message For You Bal 💌
+    </button>
+
+</section>
+
+
+<!-- Voice Section -->
+<section id="voice-section" class="hidden">
+
+    <h1>Special Voice Message 🎙️</h1>
+
+    <button id="playVoice">
+        ▶ Play Voice Message
+    </button>
+
+    <button id="musicBtn">
+        🎵 Play / Pause Music
+    </button>
+
+    <button id="journeyBtn">
+        Continue ❤️
+    </button>
+
+</section>
+
+
+<!-- Friendship -->
+<section id="journey-section" class="hidden">
+
+    <h1>Our Friendship Journey ⏳</h1>
+
+    <h2>Friends Since 1 January 2026</h2>
+
+    <h3 id="daysCounter"></h3>
+
+    <button id="finalBtn">
+        Final Surprise 🎉
+    </button>
+
+</section>
+
+
+<!-- Final -->
+<section id="final-section" class="hidden">
+
+    <div class="final-overlay"></div>
+
+    <!-- तुमचा दोघांचा photo -->
+    <img src="assets/images/photo1.jpeg"
+         class="final-photo">
+
+    <div class="final-content">
+
+        <h1>Happy Birthday Shanee 🎂</h1>
+
+
+
+        <p>
+            May your life always be filled with happiness,
+            success, laughter and beautiful memories.
+        </p>
+
+        <p>
+            Thank you for being such an amazing person
+            and a wonderful friend, Bal. 🌸
+        </p>
+
+        <p>
+            Keep smiling, keep shining and enjoy your
+            special day to the fullest ❤️
+        </p>
+
+        <h2>
+            ✨ May Mahadev Always Bless You 🔱
+        </h2>
+
+        <h3>Har Har Mahadev ❤️</h3>
+
+    </div>
+
+</section>
+
+<canvas id="fireworks"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
